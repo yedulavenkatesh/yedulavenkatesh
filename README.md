@@ -43,7 +43,7 @@ To become a skilled engineer in the Electronics and Communication field by impro
 📫 Connect With Me
 
 - GitHub: "My GitHub Profile" (https://github.com/)
-- LinkedIn: Add your LinkedIn profile URL here.
+- LinkedIn: https://www.linkedin.com/in/yedula-venkatesh-5a4797386?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 ---
 
